@@ -4,25 +4,9 @@
 const ANUNTURI = [
   {
     data: "2026-12-13",
-    titlu: "Sfințirea Paraclisului „Acoperământul Maicii Domnului”",
+    titlu: "Sfințirea Paraclisului Sfântul Mucenic Fanurie",
     text: "Duminică, 13 decembrie 2026, Înaltpreasfințitul Părinte Teofan, Mitropolitul Moldovei și Bucovinei, înconjurat de un sobor de preoți și diaconi, a sfințit Paraclisul parohiei noastre. Mulțumim lui Dumnezeu și tuturor celor care au contribuit la înălțarea acestui sfânt lăcaș!",
     important: false
-  },
-  {
-    data: "2026-12-18",
-    titlu: "Apel pentru achitarea datoriei de la fundație",
-    text: "Fundația este încheiată, până la cota ±0,00. Datoria rămasă este de 81.734 lei. Vă rugăm ca, împreună, să o achităm, ca apoi să putem intra la zidit, la cărămizi. Se poate dona în cont sau în numerar, prin direcționarea a 3,5% din impozit (Formularul 230), prin contract de sponsorizare sau prin redirecționarea impozitului pe profit (Formularul 177).",
-    important: true
-  },
-  {
-    data: "2027-05-25",
-    titlu: "Termen pentru Formularul 230",
-    text: "Până la 25 mai se poate depune Formularul 230, prin care 3,5% din impozitul pe venit ajunge la parohie, fără niciun cost pentru dumneavoastră."
-  },
-  {
-    data: "2027-10-01",
-    titlu: "Hramul parohiei",
-    text: "Prăznuirea Acoperământului Maicii Domnului, ocrotitoarea parohiei noastre. Programul slujbei va fi anunțat de părintele paroh."
   }
 ];
 const luni = ["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"];
