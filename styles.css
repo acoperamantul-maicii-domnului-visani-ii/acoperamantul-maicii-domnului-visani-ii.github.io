@@ -111,7 +111,9 @@ h3 { font-size: 1.45rem; }
 .times b { display: block; color: var(--gold); font-size: .95rem; }
 
 /* ---------- news ---------- */
-.news { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2rem; }
+.news { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 2rem; }
+.news .strip a:only-child { grid-column: 1 / -1; aspect-ratio: auto; }
+.news .strip a:only-child img { height: auto; }
 .news article { background: #fff; border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
 .news time { color: var(--gold); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
 .news h3 { margin-top: .4rem; }

@@ -3,6 +3,26 @@
 // Anunțurile se afișează automat în ordinea datei.
 const ANUNTURI = [
   {
+    data: "2025-04-20",
+    titlu: "Prima noapte de Înviere",
+    text: "Prima noapte de Înviere (în fundal, orașul Iași).",
+    foto: ["img/viata/inviere1.jpg", "img/viata/inviere2.jpg"],
+    important: false
+  },
+  {
+    data: "2025-09-30",
+    titlu: "Corul de copii „Stejărelul” din Bârnova",
+    text: "În ajunul praznicului Acoperământului Maicii Domnului, ne-au cântat și ne-au încântat copiii din corul „Stejărelul” din Bârnova. Dirijor: domnul profesor Radu Dumitru.",
+    important: false
+  },
+  {
+    data: "2026-07-16",
+    titlu: "Tabăra din pridvorul satului",
+    text: "16–18 iulie 2026, Vișani 3 – Vișani 2. Niciun copil fără vacanță!",
+    foto: ["img/viata/afis_tabara.jpg"],
+    important: false
+  },
+  {
     data: "2026-12-13",
     titlu: "Sfințirea Paraclisului Sfântul Mucenic Fanurie",
     text: "Duminică, 13 decembrie 2026, Înaltpreasfințitul Părinte Teofan, Mitropolitul Moldovei și Bucovinei, înconjurat de un sobor de preoți și diaconi, a sfințit Paraclisul parohiei noastre. Mulțumim lui Dumnezeu și tuturor celor care au contribuit la înălțarea acestui sfânt lăcaș!",
@@ -24,6 +44,7 @@ ANUNTURI.slice()
     el.innerHTML = `<time datetime="${a.data}">${formatData(a.data)}</time><h3></h3><p></p>`;
     el.querySelector("h3").textContent = a.titlu;
     el.querySelector("p").textContent = a.text;
+    if (a.foto) el.insertAdjacentHTML("beforeend", `<div class="strip strip--two">${a.foto.map(f => `<a href="${f}"><img src="${f}" alt="${a.titlu}" loading="lazy"></a>`).join("")}</div>`);
     list.appendChild(el);
   });
 
